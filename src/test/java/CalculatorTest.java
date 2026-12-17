@@ -5,14 +5,14 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class CalculatorTest {
 
-    Calculator calculator = new Calculator();
+    private Calculator calculator;
 
     @Test
-    void add() {
+    void add1() {
         assertEquals(calculator.add(80, -70), calculator.add(4,6));
         assertTrue(calculator.add(7, -3) > 0);
         assertNotNull(calculator.add(1, -1));
-    private Calculator calculator;
+    }
 
     @BeforeEach
     void setUp() {
@@ -20,7 +20,7 @@ class CalculatorTest {
     }
 
     @Test
-    void add() {
+    void add2() {
         assertEquals(7, calculator.add(3, 4), "3 + 4 must equals 7");
     }
 
@@ -44,17 +44,18 @@ class CalculatorTest {
     void times() {
         assertEquals(calculator.times(80, -70), calculator.times(-56,100));
         assertTrue(calculator.times(7, -3) < 0);
-        assertNotNull(calculator.times(1, -1));    }
+        assertNotNull(calculator.times(1, -1));    
+    }
 
     @Test
-    void solver() {
+    void solver1() {
         assertTrue(calculator.solver() != 1);
         assertNotNull(calculator.solver());    }
         assertEquals(8, calculator.times(4, 2), "4 * 2 must equals 8");
     }
 
     @Test
-    void solver() {
+    void solver2() {
         assertEquals(9, calculator.solver(3, 2, 3), "Equation: y = kx + b. k = 3, x = 2, b = 3. Right answer: 9");
     }
 }
