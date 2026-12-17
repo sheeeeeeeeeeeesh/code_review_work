@@ -50,7 +50,7 @@ class CalculatorTest {
     @Test
     void solver1() {
         assertTrue(calculator.solver() != 1);
-        assertNotNull(calculator.solver());    }
+        assertNotNull(calculator.solver());
         assertEquals(8, calculator.times(4, 2), "4 * 2 must equals 8");
     }
 
