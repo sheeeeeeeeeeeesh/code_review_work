@@ -17,6 +17,13 @@ jobs:
       matrix:
         os: [ ubuntu-latest, macos-latest, windows-latest ]
         java: [ 11, 13, 17 ]
+        include:
+          - java: 11
+            distribution: temurin
+          - java: 13
+            distribution: zulu
+          - java: 17
+            distribution: temurin
     steps:
       - uses: actions/checkout@v7
       - name: Set up JDK 11
